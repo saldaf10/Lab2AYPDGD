@@ -1,0 +1,16 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Credenciales y archivos temporales (SEGURIDAD)
+aws_credentials
+check_aws.py
+check_lambda.py
+.env
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
